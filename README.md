@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Windows Event Log Analysis & Incident Investigation
 
 **Duration:** July 2025 – August 2025  
@@ -6,13 +6,13 @@
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 This project demonstrates hands-on analysis of Windows Security Event Logs to investigate unauthorized access attempts and abnormal user activity. The goal was to simulate real SOC Level 1 investigations by correlating authentication, PowerShell, and system events and validating log ingestion within a SIEM environment.
 
 ---
 
-## 🧪 Lab Environment
+## Lab Environment
 
 - Operating System: Windows 10
 - Log Source: Windows Event Viewer
@@ -23,7 +23,7 @@ This project demonstrates hands-on analysis of Windows Security Event Logs to in
 
 ---
 
-## 🔍 What Was Performed
+## What Was Performed
 
 - Analyzed Windows Security logs for failed authentication attempts
 - Correlated authentication, privilege, and process creation events
@@ -34,9 +34,3 @@ This project demonstrates hands-on analysis of Windows Security Event Logs to in
 
 ---
 
-## 📁 Repository Structure
-
-=======
-# windows-log-analysis
-Windows Event Log Analysis &amp; Incident Investigation (SOC Lab)
->>>>>>> a1f504ef17d7d8193e1bbf9559b17a4418339ab3
